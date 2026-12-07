@@ -1,0 +1,4 @@
+CENTRAL DE GESTAO LITERARIA - PACOTE PWA
+1) Hospede esta pasta em HTTPS (Netlify, Vercel, GitHub Pages, Cloudflare Pages) ou rode localmente (localhost).
+2) Abra o endereco no Chrome/Edge (computador ou Android) ou Safari (iPhone) e use "Instalar app" / "Adicionar a tela inicial".
+3) Funciona offline. Os dados ficam no aparelho; use Configuracoes > Exportar backup regularmente.
